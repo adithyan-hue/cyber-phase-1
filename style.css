@@ -1,0 +1,23 @@
+body {
+    text-align: center; /* centers everything */
+    font-family: Arial, sans-serif;
+    margin-top: 50px;
+}
+
+img {
+    width: 400px; /* keeps image manageable */
+    transition: all 0.3s ease; /* smooth toggle effect */
+}
+
+button {
+    background-color: #4CAF50; /* green */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049; /* darker green on hover */
+}
